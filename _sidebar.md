@@ -56,3 +56,4 @@
 
 ========= not on  test 2 ==================
 - [26-async, await](26-async-await.md)
+- [27-classes](27-classes.md)
