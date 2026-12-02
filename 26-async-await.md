@@ -124,25 +124,17 @@ Run this code and see how the messages are logged:
 
 ```javascript
 async function myFunction()
-
 {
+    console.log('In the function!');
+    const result = await one();
 
-console.log('In the function!');
-
-const result = await one();
-
-console.log(result)}
-
-
+    console.log(result)}
+}
 
 console.log("Before");
-
 myFunction();
-
 console.log("After");
 ```
-
-
 
 ## Modern Promises
 
