@@ -252,57 +252,6 @@ promise
 Why? `test()` is an `async` function, so it ALWAYS returns a `promise`
 
 
-
-# Page blocking
-
-To block or not to block, that is the question. Given the below sleep function:
-
-```js
-function sleep(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
-```
-
-## Q1
-
-```js
-async function test() {
-  await sleep(10000);
-  console.log("hi");
-}
-test();
-```
-
-Will it block? YES
-
-Why? `sleep(10000)` pauses for 10 seconds.
-
-## Q2
-
-```js
-function test() {
-  return new Promise((resolve, reject) => {
-    sleep(10000);
-    resolve(6);
-  });
-}
-test();
-console.log("hi");
-```
-
-Will it block? NOPE
-
-Why? Even though `sleep(10000)` pauses within the `Promise`, it doesn’t stop `console.log("hi")` from running _immediately_ afterward
-
-## Q3
-
-```js
-async function test() {
-  await sleep(10000);
-  return 6;
-}
-test();
-console.log("hi");
 ```
 
 Will it block? NOPE
