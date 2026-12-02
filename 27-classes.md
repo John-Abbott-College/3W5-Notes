@@ -1,10 +1,3 @@
----
-# General Information
-category: "Web Programming I"
-title: "Classes"
-created: "2024-11-12"
-number: 33
----
 
 # Intro to Classes
 
