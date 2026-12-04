@@ -118,8 +118,7 @@ await new Promise((resolve) => setTimeout(resolve, 3000));
 
 Use `async` and `await`
 
-
-
+Create the one function to return a Promise that resolves with the string "completed" after 5 seconds.
 Run this code and see how the messages are logged:
 
 ```javascript
@@ -135,6 +134,8 @@ console.log("Before");
 myFunction();
 console.log("After");
 ```
+-what happens if you reject your promise instead?
+
 
 ## Modern Promises
 
@@ -256,4 +257,28 @@ Why? `test()` is an `async` function, so it ALWAYS returns a `promise`
 
 Will it block? NOPE
 
-Why? Since `test()` is declared as an `async` function, it ALWAYS returns a `promise` allowing JavaScript to skip over the internal `sleep(10000)`
+Why? Since `test()` is declared as an `async` function, it ALWAYS returns a `promise`
+allowing JavaScript to skip over the internal `sleep(10000)`
+
+
+# Exercise 2
+
+Rewrite this fetch using async/await
+```js
+let requestURL =
+  "https://mdn.github.io/learning-area/javascript/oojs/json/superheroes.json";
+
+//set the URL to retrieve info from
+fetch(requestURL)
+.then((response) => {
+    return response.json();
+.then((superHeroes) => {console.log(superHeroes)});
+.catch(error => {
+        console.log("Something went wrong:", error.message);
+    });
+```
+
+Make sure you see the logged JS object!
+
+
+
