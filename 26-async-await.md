@@ -259,7 +259,7 @@ Will it block? NOPE
 
 Why? Since `test()` is declared as an `async` function, it ALWAYS returns a `promise`
 allowing JavaScript to skip over the internal `sleep(10000)`
-
+```
 
 # Exercise 2
 
