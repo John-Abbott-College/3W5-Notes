@@ -160,5 +160,107 @@ In JavaScript, getters and setters CANNOT be `async`. This is because getters an
 
 # Exercise 1 
 
-Create a Pokémon class that includes both a getter and setter for the `name` field, as well as a regular method to fetch its abilities.
+Create a class called Character that contains:
+- A name property.
+- A health property, initialized to 100.
+- A takeDamage(amount) method that decreases the character's health without allowing it to go below 0.
+- A displayInfo() method that displays the character's name and current health in the console.
+  
+Part 2 – Child classes
+Create two classes that extend the Character class:
+
+Warrior
+- An additional property called strength.
+- An attack(target) method that decreases the target's health by the warrior's strength.
+  
+Wizard
+- An additional property called mana, initialized to 50.
+- A castSpell(target) method that inflicts 25 damage and consumes 10 mana.
+- If the wizard has insufficient mana, display an appropriate message instead.
+  
+Both child classes must use super() in their constructors.
+
+# Access modifiers in classes
+
+## Vanilla JS
+Before ES2022:  Developers used _ (underscore) to signal that a field/method was protected or private, but the JS engine did not enforce it!
+
+With ES2022: # was introduced as a way to enforce the access modifiers - at runtime though (why? because JS is an interpreted language)!
+
+```js
+class BankAccount {
+  owner;          // Public field
+  #balance = 0;   // Private field
+
+  constructor(owner, initialDeposit) {
+    this.owner = owner;
+    this.#balance = initialDeposit;
+  }
+
+  // Public method
+  deposit(amount) {
+    if (amount > 0) {
+      this.#logTransaction(amount);
+      this.#balance += amount;
+    }
+  }
+
+  // Private method
+  #logTransaction(amount) {
+    console.log(`Deposited: $${amount}`);
+  }
+
+  getBalance() {
+    return this.#balance;
+  }
+}
+```
+
+## TypeScript
+If you use TypeScript (next semester!), the usual access modifier keywords are used: public/private/protected
+
+
+## What is TypeScript?
+
+**JavaScript, but with types!**
+
+- TypeScript (TS) is a superset of JavaScript (JS).
+- Everything you learned this semester still applies.
+- TypeScript introduces static type checking.
+- Errors can be detected before running your program.
+- TypeScript is converted into JavaScript, which runs in the browser.
+
+**TypeScript (.ts) → Compiler → JavaScript (.js)**
+
+**Catch mistakes before they become bugs.**
+
+#### JavaScript
+
+```javascript
+function add(a, b) {
+    return a + b;
+}
+
+add(5, "10"); // Returns "510" — unexpected!
+```
+
+#### TypeScript
+
+```typescript
+function add(a: number, b: number) {
+    return a + b;
+}
+
+add(5, "10"); // Type error detected!
+```
+
+#### Benefits
+
+- Earlier error detection
+- Better autocomplete in VS Code
+- Easier to understand and maintain code
+- Greater confidence when working on large projects
+
+
+
 
