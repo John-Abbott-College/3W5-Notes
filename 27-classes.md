@@ -90,15 +90,15 @@ These guys have a bit more restrictive syntax
 class SomeClass {
   constructor(param1) {
     this.field1 = param1;
-    this.secretField = 3;
+    this._secretField = 3;
   }
   // getter
-  get getField() {
-    return this.secretField;
+  get secretField() {
+    return this._secretField;
   }
   // setter
-  set setField(value) {
-    this.secretField = value;
+  set secretField(value) {
+    this._secretField = value;
   }
 }
 ```
