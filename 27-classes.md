@@ -161,12 +161,16 @@ In JavaScript, getters and setters CANNOT be `async`. This is because getters an
 # Exercise 1 
 
 Create a class called Character that contains:
-- A name property.
+- A name property, add a getter and a setter
 - A health property, initialized to 100.
 - A takeDamage(amount) method that decreases the character's health without allowing it to go below 0.
 - A displayInfo() method that displays the character's name and current health in the console.
-  
-Part 2 – Child classes
+
+Create an instance of your class and call its displayInfo method.
+
+
+# Exercise 2 
+Child classes
 Create two classes that extend the Character class:
 
 Warrior
