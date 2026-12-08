@@ -109,9 +109,9 @@ Example usage:
 // init class
 let theInstance = new SomeClass(3);
 // set field
-theInstance.setField = 34;
+theInstance.secretField = 34;
 // get field
-console.log(theInstance.getField);
+console.log(theInstance.secretField);
 ```
 
 # Common Class Mistakes
