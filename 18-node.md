@@ -48,7 +48,7 @@ node -v
 
 This command will display your Node.js version in the console. If you encounter an error at this point, it indicates that Node.js is not installed.
 
-Edit the environment variables for your account (not the system ones). Add two new entried to the Path environment variable:
+Edit the environment variables for your account (not the system ones). Add two new entries to the Path environment variable:
 
 ```bash
 %USERPROFILE%\AppData\Roaming\npm
@@ -133,7 +133,7 @@ When I run the above in a blank project with a package, you should see the follo
 ```md
 node-app
 ├── node-modules
-│ ├── a bunch of stull lol
+│ ├── a bunch of stuff lol
 ├── package-lock.json
 ├── package.json
 ```

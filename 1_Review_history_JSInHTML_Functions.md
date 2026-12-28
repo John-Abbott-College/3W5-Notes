@@ -320,7 +320,7 @@ Major differences from other languages:
 
 ## Hands-on 
 
-### Exercises (answers will be adeded to the end of this page)
+### Exercises (answers will be added to the end of this page)
 
 1. Do these quick W3 schools [JS Functions exercises] (https://www.w3schools.com/js/exercise_js.asp?filename=exercise_js_functions1)
 3. What will be logged to console when a page is loaded with this code in a script tag?

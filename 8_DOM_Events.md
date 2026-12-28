@@ -69,7 +69,7 @@ Here’s a list of some DOM events:
 
 ## Event Handlers
 
-> To ktrigger an action when a specific event happens, we can assign an **event handler** to the event.
+> To trigger an action when a specific event happens, we can assign an **event handler** to the event.
 >
 > **An event handler is a JavaScript function.**
 

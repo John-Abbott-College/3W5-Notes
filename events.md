@@ -373,7 +373,7 @@ Allow the color to change according to the mouse position (like above) but **onl
 <details>
     <summary>Display hint</summary>
     <ul>
-        <li>To read the state of the Alt key, check the MouseEvent reference in the Event Types of the the notes.</li><br>
+        <li>To read the state of the Alt key, check the MouseEvent reference in the Event Types of the notes.</li><br>
     </ul>
 </details>
 

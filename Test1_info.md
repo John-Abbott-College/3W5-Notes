@@ -197,7 +197,7 @@
   
 * Making sure the DOM is ready
   
-  * Know why it is important and and how to use
+  * Know why it is important and how to use
     * $(document).ready()
     * DOMContentLoaded event
   
