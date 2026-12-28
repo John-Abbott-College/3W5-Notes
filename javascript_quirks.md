@@ -12,7 +12,7 @@ You can think of primitive data types as infant variables that can't do anything
 
 <br>
 
-There are certain manipulations that are very common to person on primitive types. 
+There are certain manipulations that are very common to perform on primitive types. 
 
 For example:
 
@@ -26,7 +26,7 @@ For example:
 
 <br>
 
-Except for `null` and `undefined`, all primitive types have object equivalents that wrap around the them (notice how they start in upper case) :
+Except for `null` and `undefined`, all primitive types have object equivalents that wrap around them (notice how they start in upper case) :
 
 - [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) for the string primitive.
 - [`Number`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) for the number primitive.
@@ -56,7 +56,7 @@ The method `toUpperCase()` works because "behind the scenes", JavaScript used th
 
 <br>
 
-1. Primitives types are still primitive and can only store a single value (no methods of properties).
+1. Primitive types are still primitive and can only store a single value (no methods or properties).
 2. The language allows methods and properties to be called on strings, numbers, booleans and symbols.
 3. In order for that to work, a special “object wrapper” that provides the extra functionality is created, used, and then is destroyed.
 

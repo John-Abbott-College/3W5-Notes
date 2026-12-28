@@ -53,7 +53,7 @@
       \> npm install
 
       - To install a specific package: npm install <packageName>
-      - the package will be dowloaded into the node_modules directory
+      - the package will be downloaded into the node_modules directory
 
       If you have a package.json, the package name will be added to the list of dependencies.  
 

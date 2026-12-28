@@ -45,13 +45,13 @@ Now we will look at each form component in a little more detail:
 
 ## &lt;form&gt; Element
 
-As mentioned, the the `<form>` tag is used to create an HTML form for user input.
+As mentioned, the `<form>` tag is used to create an HTML form for user input.
 
 
 
 >  The most important attributes of `<form>`  is `action` , which defines the URL of where to send the data.
 
-<br> The URL usually points to a server-site script which will parse the data (categorizer it) and store it.
+<br> The URL usually points to a server-site script which will parse the data (categorize it) and store it.
 
 In this course we will not look at server side processing. Typical languages used for this are PHP, Python, Ruby and JavaScript (using NodeJs frameworks like Express).
 
@@ -126,7 +126,7 @@ By default the `type` attribute is "text".
 
 > The `<input>` element is very extensible and adaptable. There are dozens of properties available. We will only focus on a few.
 >
-> To learn more, visite the [MDN Web docs page on the `<input>` element.](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)
+> To learn more, visit the [MDN Web docs page on the `<input>` element.](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)
 
 <br>
 

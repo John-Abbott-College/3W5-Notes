@@ -66,7 +66,7 @@ In order to add new elements to the DOM using the methods listed above, follow t
 
    
 
-3. Get a reference the node to receive the new element as its last child. To position the new node amongst other siblings, a reference to a sibling is also necessary.
+3. Get a reference to the node to receive the new element as its last child. To position the new node amongst other siblings, a reference to a sibling is also necessary.
 
    <br>
 
